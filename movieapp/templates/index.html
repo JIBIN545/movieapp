@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}
+Movie List
+{% endblock %}
+
+{% block content %}
+
+<div class="container-fluid bg-secondary min-vh-100">
+
+    <h2 class="text-center text-white pt-4">
+        Movie List
+    </h2>
+
+    <div class="row justify-content-center mt-4">
+
+        <!-- THUDARUM -->
+
+        <div class="col-md-3">
+
+            <div class="card">
+
+                <img src="{% static 'images/thudarum.jpg' %}"
+                     class="card-img-top">
+
+                <div class="card-body text-center">
+
+                    <h5 class="text-primary">
+                        THUDARUM
+                    </h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PREMALU -->
+
+        <div class="col-md-3">
+
+            <div class="card">
+
+                <img src="{% static 'images/premalu.jpg' %}"
+                     class="card-img-top">
+
+                <div class="card-body text-center">
+
+                    <h5 class="text-primary">
+                        PREMALU
+                    </h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
